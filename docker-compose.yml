@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  server:
+    build: ./server
+    ports:
+      - "4000:4000"
+
+  web:
+    build: ./client
+    ports:
+      - "8080:80"
+      - "8443:443"
+    depends_on:
+      - server
+    volumes:
+      - ./certs:/etc/nginx/certs:ro

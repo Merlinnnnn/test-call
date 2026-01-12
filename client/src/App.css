@@ -246,6 +246,21 @@ input[type="tel"] {
   background: rgba(28, 142, 142, 0.08);
 }
 
+.room-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+.room-status {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(255, 107, 74, 0.08);
+}
+
 .wave {
   width: 48px;
   height: 48px;
